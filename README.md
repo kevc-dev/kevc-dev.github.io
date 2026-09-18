@@ -1,81 +1,62 @@
-## Senior Software Engineer
+## Software Engineer
 
-Senior Software Engineer with 7+ years of experience building payment processing systems. Currently at MiCamp Solutions in Scottsdale, where I lead development on the WAVit Payments Android app, integrating with terminals like Clover, PAX, Dejavoo, and Sunmi. My day-to-day involves merchant services APIs, PCI DSS compliance, and making sure small businesses get paid reliably.
+Software engineer in Scottsdale, Arizona. I build payment processing systems and Android apps for merchants at MiCamp Solutions, working on the WAVit Payments app and the merchant services APIs behind it, integrating with terminals like Clover, PAX, and Dejavoo while keeping everything PCI compliant.
 
-[Email](mailto:contact@kev-c.dev) | [LinkedIn](https://www.linkedin.com/in/kevc-dev/) | Scottsdale, Arizona
+[Email](mailto:contact@kev-c.dev) | [LinkedIn](https://www.linkedin.com/in/kevc-dev/) | [GitHub](https://github.com/kevc-dev) | Scottsdale, Arizona
 
 ---
 
-## Work Experience
-
-### Senior Software Engineer, MiCamp Solutions — Scottsdale, Arizona
-*Nov 2024 — Present*
-- Lead development of payment transaction systems, integrating custom APIs and CRM systems for merchants needs
-- Standardize Agile workflows with Jira and Confluence, reducing project management time by 25%
-- Collaborate with Sales, Marketing, and Finance to align payment solutions with business objectives
+## Experience
 
 ### Software Engineer, MiCamp Solutions — Scottsdale, Arizona
-*Jan 2023 — May 2024*
-- Developed Android and iOS apps using Java, Kotlin, and Swift, growing the user base to 5,000+ active users while maintaining 99.5% uptime
-- Developed web applications using Java Spring Boot, processing $1M+ in monthly transaction volume
-- Designed and implemented RESTful APIs, enhancing data synchronization speed by 40%
-- Implemented robust CI/CD pipelines using Jenkins and Git, enabling automated testing and deployment
+*May 2024 — Present*
+- Develop and maintain merchant services APIs and payment processing features that integrate with Clover, PAX, and Dejavoo terminals while keeping the platform PCI compliant
+- Ship features and fixes for the WAVit Payments Android app, used by 5,000+ merchants with 99.5% uptime
+- Improved transaction throughput by 40% by optimizing payment API synchronization with SignalR and SQL Server
+- Helped migrate legacy services to AWS, reducing recurring infrastructure cost by 40%
+- Maintain CI/CD pipelines in Azure DevOps and Jenkins with automated tests and deployment gates
 
-### Intermediate Developer, Tata Consultancy Services — Toronto, Ontario, Canada
-*Oct 2021 — Jan 2023*
-- Developed scalable web banking solutions using Java Spring Boot, serving over 500,000 daily active users
-- Integrated OpenText information management tools, improving team document processing efficiency by 35%
-- Developed automated SQL store procedures and triggers to process customers' information and performance by 50%
-- Implemented test-driven development (TDD) practices, reducing post-deployment issues by 40%
-- Conducted unit tests and API validation using Postman, achieving comprehensive test coverage
-
-### Developer I, Teleperformance — Bogota, Colombia
-*Oct 2018 — Oct 2021*
-- Developed web management platform in Java Spring Boot, reducing hiring processing time by 70%
-- Developed web applications using Node.js and Angular, increasing user engagement by 25%
-- Implemented data processing solutions with SQL Server and Python, enhancing data analysis capabilities by 50%
-- Created responsive websites using PHP, HTML5, CSS3, and JavaScript, improving mobile traffic by 40%
-- Contributed to HR Analytics Attrition Power BI report helping reduce employee turnover by 15%
+### Software Engineering Intern, MiCamp Solutions — Scottsdale, Arizona
+*Jan 2023 — May 2024 (Internship Program)*
+- Built features for the WAVit Payments Android app in Java and Kotlin, integrating terminal SDKs, Firebase, and REST/SOAP services
+- Wrote unit tests and Postman collections to validate payment APIs before release
+- Helped set up Azure DevOps CI/CD pipelines for .NET applications, including build, test, and release stages
+- Fixed bugs across the Android app and backend, working through code review with the engineering team
 
 ---
 
-## Technical Skills
+## Skills
 
-**Programming:** Java, Kotlin, Python, JavaScript, TypeScript
+**Languages:** Java, Kotlin, C#, Python, JavaScript, TypeScript, Swift
 
-**Frameworks:** Spring Boot, React, Angular, Node.js, ASP.NET Core
+**Backend:** .NET, ASP.NET Core, Spring Boot, Node.js, SignalR, REST, SOAP
 
-**Data:** SQL Server, MySQL, MongoDB, PostgreSQL
+**Mobile:** Android (Java, Kotlin), iOS (Swift), Firebase
 
-**Cloud/DevOps:** AWS, Azure, Docker, Jenkins, Git, CI/CD
+**Data:** SQL Server, MySQL
 
-**APIs:** REST, SOAP
+**Cloud & DevOps:** AWS, Azure DevOps, Docker, Jenkins, Git, CI/CD
 
-**Architecture:** Microservices, MVC, MVP, MVVM
+**Payments:** Payment gateways, POS terminal SDKs, PCI compliance
 
-**Tools:** Jira, Confluence, Postman, JMeter
-
-**Methodologies:** Agile, Scrum
+**Testing & Tools:** JUnit, Postman, JMeter, Jira, Confluence, Agile/Scrum
 
 ---
 
 ## Education
 
-### Master of Computer Science
-*Arizona State University, In Progress*
+### Master of Science, Computer Science
+*Arizona State University, 2025 — Fall 2026 (expected)*
 
-### CS Professional Certification in AI and Machine Learning
+### Professional Certification in AI and Machine Learning
 *Arizona State University, 2025*
 
-### Bachelor of Science in Software Engineering
-*Grancolombiano Polytechnic University, 2023*
+---
+
+## About
+
+I work on the software that lets small businesses get paid. Outside work I'm pursuing a Master's in Computer Science at Arizona State University, with a focus on machine learning. I'm a U.S. Permanent Resident and do not require sponsorship.
 
 ---
 
-## About Me
-
-Originally from Colombia, I moved to the United States in 2023 and built my career here from scratch. Each role has deepened my understanding of how financial software works at scale. I hold ASU's Professional Certification in AI and Machine Learning, and I'm currently pursuing a Master's in Computer Science at Arizona State University, focusing on AI reliability in regulated financial environments and fraud detection.
-
----
-
-*Built with Jekyll and GitHub Pages. Last updated: March 2026*
+*Hosted on GitHub Pages. Last updated: September 2026*
