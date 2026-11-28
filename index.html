@@ -698,11 +698,12 @@ I hold a Master of Computer Science from Arizona State University. I'm a U.S. Pe
     <footer>
         <div class="container footer-content">
             <p>When I'm not coding, you can find me exploring the <a href="assets/ee/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffaa33;"><b>Arizona desert</b> 🌵</a></p>
-            <p style="margin-top: 20px; font-size: 14px;">&copy; 2026 Kevin Calescibetta. All rights reserved.</p>
+            <p style="margin-top: 20px; font-size: 14px;">&copy; <span id="footer-year">2026</span> Kevin Calescibetta. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Link to external JS -->
+    <script>document.getElementById("footer-year").textContent = new Date().getFullYear();</script>
     <script src="assets/js/main.js" defer></script>
 </body>
 </html>
