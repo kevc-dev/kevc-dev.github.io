@@ -116,16 +116,14 @@
     <header>
         <div class="container nav-container">
             <a href="/" class="logo">
-                <span class="typewriter-container">
-                    <span class="typewriter">kev-c</span>
-                </span>
+                kev-c.dev
             </a>
             <nav class="nav-links" aria-label="Main navigation">
                 <a href="#impact">At a Glance</a>
                 <a href="#projects">Work</a>
-                <a href="#focus">Current Focus</a>
-                <a href="#expertise">Expertise</a>
-                <a href="#journey">Journey</a>
+                <a href="#what-i-do">What I Do</a>
+                <a href="#journey">Experience</a>
+                <a href="#expertise">Skills</a>
                 <a href="#connect">Connect</a>
             </nav>
             <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -139,7 +137,7 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>Hey, I'm Kevin!</h1>
+                <h1>Kevin Calescibetta</h1>
                 <p style="margin-bottom: 16px;">I help businesses find the right way to take payments, get them up and running, and build what's missing.</p>
                 <p>I'm a senior software engineer in Scottsdale, Arizona, with 7+ years in financial software. These days I build with a team of AI agents.</p>
                 <div class="hero-buttons">
@@ -166,7 +164,7 @@
                     <div class="impact-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
                     </div>
-                    <div class="impact-value" data-count="7" data-suffix="+">0</div>
+                    <div class="impact-value">7+</div>
                     <div class="impact-label">Years in Financial Software</div>
                     <p class="impact-desc">Payroll, banking and payments, the last three-plus years in payment processing.</p>
                 </div>
@@ -174,7 +172,7 @@
                     <div class="impact-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                     </div>
-                    <div class="impact-value" data-count="5000" data-suffix="+">0</div>
+                    <div class="impact-value">5,000+</div>
                     <div class="impact-label">App Users</div>
                     <p class="impact-desc">WAVit Payments, the Android app I led, grew to 5,000+ users at 99.5% uptime.</p>
                 </div>
@@ -182,7 +180,7 @@
                     <div class="impact-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                     </div>
-                    <div class="impact-value" data-count="2700" data-suffix="+">0</div>
+                    <div class="impact-value">2,700+</div>
                     <div class="impact-label">Automated Tests</div>
                     <p class="impact-desc">Passing on the in-house payment gateway I'm building, with 91 security threats analyzed.</p>
                 </div>
@@ -190,7 +188,7 @@
                     <div class="impact-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
                     </div>
-                    <div class="impact-value" data-count="500" data-suffix="K+">0</div>
+                    <div class="impact-value">500K+</div>
                     <div class="impact-label">Daily Users</div>
                     <p class="impact-desc">Scotiabank's web banking platform, where I built event-driven microservices.</p>
                 </div>
@@ -269,7 +267,7 @@
 
     <!-- ===== LIGHT BLOCK: "The Substance" ===== -->
 
-    <section class="section section-light">
+    <section id="what-i-do" class="section section-light">
         <div class="container">
             <h2 class="section-title reveal">What I Do</h2>
             <p class="section-subtitle reveal" style="--reveal-index: 1">I work where payment technology meets the people who need it.</p>
@@ -291,9 +289,207 @@
         </div>
     </section>
 
-    <section id="expertise" class="section section-light">
+    <div class="section-gradient gradient-white-to-black"></div>
+
+    <!-- ===== DARK BLOCK: "The Story" ===== -->
+
+    <section id="journey" class="section">
         <div class="container">
-            <h2 class="section-title reveal">Technical Skills</h2>
+            <h2 class="section-title reveal">Experience</h2>
+            <div class="journey-timeline">
+                <!-- Animated progress line -->
+                <div class="timeline-progress-line"></div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content timeline-expandable expanded">
+                        <div class="timeline-header">
+                            <div class="timeline-company-info">
+                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
+                                <div>
+                                    <h3>MiCamp Solutions</h3>
+                                    <p class="timeline-role">Senior Software Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-details">
+                            <p class="timeline-location">Scottsdale, Arizona (Hybrid)</p>
+                            <p class="year">Nov 2024 – Present</p>
+                            <div class="timeline-card-flipper">
+                                <div class="timeline-card-front">
+                                    <ul class="timeline-desc">
+                                        <li>Backend architecture lead for merchant services APIs that connect merchant applications, payment terminals, gateways and processors</li>
+                                        <li>Lead the architecture and development of a new in-house payment gateway on Fiserv Rapid Connect, built with a team of Claude agents under rules, security review and CI/CD checks I set up</li>
+                                        <li>Join sales calls with prospective clients and partners, guide them to the services that fit, help them get onboarded, and consult on integrating their software with our payment services</li>
+                                        <li>Shipped SNAP/EBT acceptance on Clover, built integrations with Clover, PAX and Dejavoo terminals and Fiserv and TSYS gateways, and completed a Clover OAuth token migration</li>
+                                        <li>Maintain PCI DSS documentation, took part in the SOC 2 audit, and mentored 3 junior developers until they worked independently</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-card-back">
+                                    <div class="timeline-skills-list">
+                                        <span class="skill-tag">C#</span>
+                                        <span class="skill-tag">.NET</span>
+                                        <span class="skill-tag">ASP.NET Core</span>
+                                        <span class="skill-tag">SQL Server</span>
+                                        <span class="skill-tag">AWS</span>
+                                        <span class="skill-tag">Azure</span>
+                                        <span class="skill-tag">Fiserv Rapid Connect</span>
+                                        <span class="skill-tag">PCI DSS</span>
+                                        <span class="skill-tag">SOC 2</span>
+                                        <span class="skill-tag">CI/CD</span>
+                                        <span class="skill-tag">Claude</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company-info">
+                                <div>
+                                    <h3>Career Break <span role="img" aria-label="United States flag">&#127482;&#127480;</span></h3>
+                                    <p class="timeline-role">Immigration transition to U.S. Permanent Resident &bull; Jun 2024 – Oct 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content timeline-expandable expanded">
+                        <div class="timeline-header">
+                            <div class="timeline-company-info">
+                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
+                                <div>
+                                    <h3>MiCamp Solutions</h3>
+                                    <p class="timeline-role">Software Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-details">
+                            <p class="timeline-location">Scottsdale, Arizona (On-site)</p>
+                            <p class="year">Jan 2023 – May 2024</p>
+                            <div class="timeline-card-flipper">
+                                <div class="timeline-card-front">
+                                    <ul class="timeline-desc">
+                                        <li>Lead developer on the WAVit Payments Android app (Java, Kotlin), integrating payment SDKs, Firebase, and REST and SOAP services. The app grew to 5,000+ users at 99.5% uptime</li>
+                                        <li>Implemented real-time payment synchronization between terminals with SignalR and SQL Server</li>
+                                        <li>Designed and deployed Azure DevOps CI/CD pipelines for .NET applications, with automated tests and deployment gates</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-card-back">
+                                    <div class="timeline-skills-list">
+                                        <span class="skill-tag">Android (Java/Kotlin)</span>
+                                        <span class="skill-tag">SDK Integration</span>
+                                        <span class="skill-tag">Firebase</span>
+                                        <span class="skill-tag">REST and SOAP APIs</span>
+                                        <span class="skill-tag">.NET</span>
+                                        <span class="skill-tag">SignalR</span>
+                                        <span class="skill-tag">C#</span>
+                                        <span class="skill-tag">SQL Server</span>
+                                        <span class="skill-tag">Azure DevOps</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content timeline-expandable expanded">
+                        <div class="timeline-header">
+                            <div class="timeline-company-info">
+                                <div class="company-logo"><img src="assets/img/TCS.png" alt="Tata Consultancy Services" class="company-logo-img"></div>
+                                <div>
+                                    <h3>Tata Consultancy Services</h3>
+                                    <p class="timeline-role">Intermediate Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-details">
+                            <p class="timeline-location">Remote</p>
+                            <p class="year">Oct 2021 – Jan 2023</p>
+                            <div class="timeline-client">
+                                <img src="assets/img/scotiabank.png" alt="Scotiabank" class="client-logo-img">
+                                <span class="client-label">Client: Scotiabank (Toronto, Canada)</span>
+                            </div>
+                            <div class="timeline-card-flipper">
+                                <div class="timeline-card-front">
+                                    <ul class="timeline-desc">
+                                        <li>Built event-driven microservices in Java EE (Apache TomEE) for Scotiabank's web banking platform, which served 500,000+ daily users</li>
+                                        <li>Integrated bank branches in 7 Caribbean countries with OpenText document management</li>
+                                        <li>Automated customer data processing with SQL and ETL procedures</li>
+                                        <li>Wrote backend test strategies, tested APIs in Postman and documented them in Confluence</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-card-back">
+                                    <div class="timeline-skills-list">
+                                        <span class="skill-tag">Java</span>
+                                        <span class="skill-tag">Apache TomEE</span>
+                                        <span class="skill-tag">Microservices</span>
+                                        <span class="skill-tag">SQL Server</span>
+                                        <span class="skill-tag">Postman</span>
+                                        <span class="skill-tag">JMeter</span>
+                                        <span class="skill-tag">Confluence</span>
+                                        <span class="skill-tag">OpenText</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content timeline-expandable expanded">
+                        <div class="timeline-header">
+                            <div class="timeline-company-info">
+                                <div class="company-logo"><img src="assets/img/Teleperformance.jpeg" alt="Teleperformance" class="company-logo-img"></div>
+                                <div>
+                                    <h3>Teleperformance</h3>
+                                    <p class="timeline-role">Developer I</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-details">
+                            <p class="timeline-location">Bogotá, Colombia (Hybrid)</p>
+                            <p class="year">Oct 2018 – Oct 2021</p>
+                            <div class="timeline-card-flipper">
+                                <div class="timeline-card-front">
+                                    <ul class="timeline-desc">
+                                        <li>Developed an HR management platform in Java Spring Boot and Java SE that automated recruiting and selection workflows</li>
+                                        <li>Built a payroll application for personnel hours and dismissals with React, Node.js and Flutter</li>
+                                        <li>Built HR analytics and financial reporting with SQL Server, Python and Power BI</li>
+                                        <li>Built an internal ERP in PHP, JavaScript and MySQL that replaced manual reporting across departments</li>
+                                    </ul>
+                                </div>
+                                <div class="timeline-card-back">
+                                    <div class="timeline-skills-list">
+                                        <span class="skill-tag">Java</span>
+                                        <span class="skill-tag">Spring Boot</span>
+                                        <span class="skill-tag">React</span>
+                                        <span class="skill-tag">Flutter</span>
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">PHP</span>
+                                        <span class="skill-tag">Node.js</span>
+                                        <span class="skill-tag">MySQL</span>
+                                        <span class="skill-tag">SQL Server</span>
+                                        <span class="skill-tag">Power BI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Skills</h2>
             <div class="expertise-grid reveal-stagger">
                 <div class="expertise-item reveal" style="--reveal-index: 0">
                     <h3>Languages</h3>
@@ -387,235 +583,6 @@
         </div>
     </section>
 
-    <div class="section-gradient gradient-white-to-black"></div>
-
-    <!-- ===== DARK BLOCK: "The Story" ===== -->
-
-    <section id="focus" class="section focus-section">
-        <div class="container">
-            <h2 class="section-title reveal">Current Focus</h2>
-            <div class="focus-content">
-                <div class="focus-text reveal" style="--reveal-index: 1">
-                    <p class="text-reveal">Right now I lead MiCamp's new in-house payment gateway, and I use AI to build it faster and safer. A team of Claude agents writes the code under rules I set, every change passes security review and 2,700+ automated tests, and nothing reaches payment code without my approval. With clients I work the same way: understand the need, steer them to the right fit, get them onboarded, and build whatever is missing.</p>
-                    <div class="skill-list" style="margin-top: 30px;">
-                        <span class="skill-tag">Payment Gateways</span>
-                        <span class="skill-tag">AI Agents</span>
-                        <span class="skill-tag">Client Solutions</span>
-                    </div>
-                </div>
-                <div class="focus-image reveal-scale" style="--reveal-index: 2">
-                    <img id="shake-image" src="assets/img/focus-icon.png" alt="Current focus: payment gateways, AI agents and client solutions" width="200" height="200" style="max-width: 200px; width: 100%;" class="shake">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="journey" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">Professional Journey</h2>
-            <div class="journey-timeline">
-                <!-- Animated progress line -->
-                <div class="timeline-progress-line"></div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content timeline-expandable">
-                        <div class="timeline-header">
-                            <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
-                                <div>
-                                    <h3>MiCamp Solutions</h3>
-                                    <p class="timeline-role">Senior Software Engineer</p>
-                                </div>
-                            </div>
-                            <span class="timeline-toggle">+</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p class="timeline-location">Scottsdale, Arizona (Hybrid)</p>
-                            <p class="year">Nov 2024 – Present</p>
-                            <div class="timeline-card-flipper">
-                                <div class="timeline-card-front">
-                                    <ul class="timeline-desc">
-                                        <li>Backend architecture lead for merchant services APIs that connect merchant applications, payment terminals, gateways and processors</li>
-                                        <li>Lead the architecture and development of a new in-house payment gateway on Fiserv Rapid Connect, built with a team of Claude agents under rules, security review and CI/CD checks I set up</li>
-                                        <li>Join sales calls with prospective clients and partners, guide them to the services that fit, help them get onboarded, and consult on integrating their software with our payment services</li>
-                                        <li>Shipped SNAP/EBT acceptance on Clover, built integrations with Clover, PAX and Dejavoo terminals and Fiserv and TSYS gateways, and completed a Clover OAuth token migration</li>
-                                        <li>Maintain PCI DSS documentation, took part in the SOC 2 audit, and mentored 3 junior developers until they worked independently</li>
-                                    </ul>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.add('flipped');">Technical Skills</button>
-                                </div>
-                                <div class="timeline-card-back">
-                                    <div class="timeline-skills-list">
-                                        <span class="skill-tag">C#</span>
-                                        <span class="skill-tag">.NET</span>
-                                        <span class="skill-tag">ASP.NET Core</span>
-                                        <span class="skill-tag">SQL Server</span>
-                                        <span class="skill-tag">AWS</span>
-                                        <span class="skill-tag">Azure</span>
-                                        <span class="skill-tag">Fiserv Rapid Connect</span>
-                                        <span class="skill-tag">PCI DSS</span>
-                                        <span class="skill-tag">SOC 2</span>
-                                        <span class="skill-tag">CI/CD</span>
-                                        <span class="skill-tag">Claude</span>
-                                    </div>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.remove('flipped');">Job Description</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div class="timeline-company-info">
-                                <div>
-                                    <h3>Career Break <span role="img" aria-label="United States flag">&#127482;&#127480;</span></h3>
-                                    <p class="timeline-role">Immigration transition to U.S. Permanent Resident &bull; Jun 2024 – Oct 2024</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content timeline-expandable">
-                        <div class="timeline-header">
-                            <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
-                                <div>
-                                    <h3>MiCamp Solutions</h3>
-                                    <p class="timeline-role">Software Engineer</p>
-                                </div>
-                            </div>
-                            <span class="timeline-toggle">+</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p class="timeline-location">Scottsdale, Arizona (On-site)</p>
-                            <p class="year">Jan 2023 – May 2024</p>
-                            <div class="timeline-card-flipper">
-                                <div class="timeline-card-front">
-                                    <ul class="timeline-desc">
-                                        <li>Lead developer on the WAVit Payments Android app (Java, Kotlin), integrating payment SDKs, Firebase, and REST and SOAP services. The app grew to 5,000+ users at 99.5% uptime</li>
-                                        <li>Implemented real-time payment synchronization between terminals with SignalR and SQL Server</li>
-                                        <li>Designed and deployed Azure DevOps CI/CD pipelines for .NET applications, with automated tests and deployment gates</li>
-                                    </ul>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.add('flipped');">Technical Skills</button>
-                                </div>
-                                <div class="timeline-card-back">
-                                    <div class="timeline-skills-list">
-                                        <span class="skill-tag">Android (Java/Kotlin)</span>
-                                        <span class="skill-tag">SDK Integration</span>
-                                        <span class="skill-tag">Firebase</span>
-                                        <span class="skill-tag">REST and SOAP APIs</span>
-                                        <span class="skill-tag">.NET</span>
-                                        <span class="skill-tag">SignalR</span>
-                                        <span class="skill-tag">C#</span>
-                                        <span class="skill-tag">SQL Server</span>
-                                        <span class="skill-tag">Azure DevOps</span>
-                                    </div>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.remove('flipped');">Job Description</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content timeline-expandable">
-                        <div class="timeline-header">
-                            <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/TCS.png" alt="Tata Consultancy Services" class="company-logo-img"></div>
-                                <div>
-                                    <h3>Tata Consultancy Services</h3>
-                                    <p class="timeline-role">Intermediate Developer</p>
-                                </div>
-                            </div>
-                            <span class="timeline-toggle">+</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p class="timeline-location">Remote</p>
-                            <p class="year">Oct 2021 – Jan 2023</p>
-                            <div class="timeline-client">
-                                <img src="assets/img/scotiabank.png" alt="Scotiabank" class="client-logo-img">
-                                <span class="client-label">Client: Scotiabank (Toronto, Canada)</span>
-                            </div>
-                            <div class="timeline-card-flipper">
-                                <div class="timeline-card-front">
-                                    <ul class="timeline-desc">
-                                        <li>Built event-driven microservices in Java EE (Apache TomEE) for Scotiabank's web banking platform, which served 500,000+ daily users</li>
-                                        <li>Integrated bank branches in 7 Caribbean countries with OpenText document management</li>
-                                        <li>Automated customer data processing with SQL and ETL procedures</li>
-                                        <li>Wrote backend test strategies, tested APIs in Postman and documented them in Confluence</li>
-                                    </ul>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.add('flipped');">Technical Skills</button>
-                                </div>
-                                <div class="timeline-card-back">
-                                    <div class="timeline-skills-list">
-                                        <span class="skill-tag">Java</span>
-                                        <span class="skill-tag">Apache TomEE</span>
-                                        <span class="skill-tag">Microservices</span>
-                                        <span class="skill-tag">SQL Server</span>
-                                        <span class="skill-tag">Postman</span>
-                                        <span class="skill-tag">JMeter</span>
-                                        <span class="skill-tag">Confluence</span>
-                                        <span class="skill-tag">OpenText</span>
-                                    </div>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.remove('flipped');">Job Description</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content timeline-expandable">
-                        <div class="timeline-header">
-                            <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/Teleperformance.jpeg" alt="Teleperformance" class="company-logo-img"></div>
-                                <div>
-                                    <h3>Teleperformance</h3>
-                                    <p class="timeline-role">Developer I</p>
-                                </div>
-                            </div>
-                            <span class="timeline-toggle">+</span>
-                        </div>
-                        <div class="timeline-details">
-                            <p class="timeline-location">Bogotá, Colombia (Hybrid)</p>
-                            <p class="year">Oct 2018 – Oct 2021</p>
-                            <div class="timeline-card-flipper">
-                                <div class="timeline-card-front">
-                                    <ul class="timeline-desc">
-                                        <li>Developed an HR management platform in Java Spring Boot and Java SE that automated recruiting and selection workflows</li>
-                                        <li>Built a payroll application for personnel hours and dismissals with React, Node.js and Flutter</li>
-                                        <li>Built HR analytics and financial reporting with SQL Server, Python and Power BI</li>
-                                        <li>Built an internal ERP in PHP, JavaScript and MySQL that replaced manual reporting across departments</li>
-                                    </ul>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.add('flipped');">Technical Skills</button>
-                                </div>
-                                <div class="timeline-card-back">
-                                    <div class="timeline-skills-list">
-                                        <span class="skill-tag">Java</span>
-                                        <span class="skill-tag">Spring Boot</span>
-                                        <span class="skill-tag">React</span>
-                                        <span class="skill-tag">Flutter</span>
-                                        <span class="skill-tag">Python</span>
-                                        <span class="skill-tag">PHP</span>
-                                        <span class="skill-tag">Node.js</span>
-                                        <span class="skill-tag">MySQL</span>
-                                        <span class="skill-tag">SQL Server</span>
-                                        <span class="skill-tag">Power BI</span>
-                                    </div>
-                                    <button class="timeline-skills-btn" onclick="event.stopPropagation(); this.closest('.timeline-card-flipper').classList.remove('flipped');">Job Description</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <section class="section">
         <div class="container">
             <h2 class="section-title reveal">Education</h2>
@@ -698,12 +665,12 @@ My Master of Computer Science is from Arizona State University (December 2026). 
     <footer>
         <div class="container footer-content">
             <p>When I'm not coding, you can find me exploring the <a href="assets/ee/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffaa33;"><b>Arizona desert</b> 🌵</a></p>
-            <p style="margin-top: 20px; font-size: 14px;">&copy; <span id="footer-year">2026</span> Kevin Calescibetta. All rights reserved.</p>
+            <p style="margin-top: 20px; font-size: 14px;">&copy; <span id="footer-year">2027</span> Kevin Calescibetta. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Link to external JS -->
-    <script>document.getElementById("footer-year").textContent = new Date().getFullYear();</script>
+    <script>document.getElementById("footer-year").textContent = Math.max(new Date().getFullYear(), 2027);</script>
     <script src="assets/js/main.js" defer></script>
 </body>
 </html>

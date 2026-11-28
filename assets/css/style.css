@@ -1894,3 +1894,53 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+/* ============================================
+   CALM DESIGN OVERRIDES
+   Static logo and name, experience always open
+   in a single column, no flip cards.
+   ============================================ */
+.hero h1 {
+    font-size: clamp(34px, 8vw, 72px);
+}
+
+.journey-timeline::before,
+.timeline-progress-line,
+.timeline-dot {
+    left: 30px;
+}
+
+.timeline-item:nth-child(odd) .timeline-content,
+.timeline-item:nth-child(even) .timeline-content {
+    width: calc(100% - 60px);
+    left: 60px;
+}
+
+.timeline-item:nth-child(odd),
+.timeline-item:nth-child(even) {
+    transform: translateY(30px);
+}
+
+.timeline-content:hover {
+    transform: none;
+}
+
+.timeline-details,
+.timeline-expandable.expanded .timeline-details {
+    max-height: none;
+    overflow: visible;
+    opacity: 1;
+    margin-top: 10px;
+}
+
+.timeline-card-back {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    margin-top: 16px;
+}
+
+.timeline-expandable {
+    cursor: default;
+}
