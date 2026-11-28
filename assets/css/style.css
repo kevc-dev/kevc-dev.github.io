@@ -1898,7 +1898,7 @@ footer {
 /* ============================================
    CALM DESIGN OVERRIDES
    Static logo and name, experience always open
-   in a single column, no flip cards.
+   in a single column.
    ============================================ */
 .hero h1 {
     font-size: clamp(34px, 8vw, 72px);
@@ -1931,14 +1931,6 @@ footer {
     overflow: visible;
     opacity: 1;
     margin-top: 10px;
-}
-
-.timeline-card-back {
-    position: static;
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    margin-top: 16px;
 }
 
 .timeline-expandable {
