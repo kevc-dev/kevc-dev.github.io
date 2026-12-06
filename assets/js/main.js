@@ -214,10 +214,123 @@
   }
 
   // ============================================
+  // HERO PARTICLES (quiet gold dots behind the hero)
+  // ============================================
+  function initHeroParticles() {
+    const hero = document.querySelector(".hero");
+    if (!hero || prefersReducedMotion) return;
+
+    const canvas = document.createElement("canvas");
+    canvas.classList.add("hero-particles");
+    hero.insertBefore(canvas, hero.firstChild);
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    let running = true;
+
+    function setup() {
+      canvas.width = hero.offsetWidth;
+      canvas.height = hero.offsetHeight;
+      const count = Math.floor((canvas.width * canvas.height) / 18000);
+      particles = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        radius: Math.random() * 1.5 + 0.5,
+        vx: (Math.random() - 0.5) * 0.3,
+        vy: (Math.random() - 0.5) * 0.3,
+        alpha: Math.random() * 0.3 + 0.1,
+      }));
+    }
+
+    function draw() {
+      if (!running) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p) => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 184, 0, ${p.alpha})`;
+        ctx.fill();
+        p.x = (p.x + p.vx + canvas.width) % canvas.width;
+        p.y = (p.y + p.vy + canvas.height) % canvas.height;
+      });
+      for (let i = 0; i < particles.length; i++) {
+        for (let k = i + 1; k < particles.length; k++) {
+          const dx = particles[i].x - particles[k].x;
+          const dy = particles[i].y - particles[k].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 100) {
+            ctx.beginPath();
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[k].x, particles[k].y);
+            ctx.strokeStyle = `rgba(255, 184, 0, ${0.05 * (1 - dist / 100)})`;
+            ctx.lineWidth = 0.5;
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+
+    setup();
+    draw();
+    window.addEventListener("resize", setup);
+
+    // Stop drawing when the hero is off screen
+    new IntersectionObserver((entries) => {
+      const visible = entries[0].isIntersecting;
+      if (visible && !running) {
+        running = true;
+        draw();
+      } else if (!visible) {
+        running = false;
+      }
+    }).observe(hero);
+  }
+
+  // ============================================
+  // NUMBER COUNTERS (count up once when scrolled into view)
+  // The real values are in the HTML, so they still show without JavaScript.
+  // ============================================
+  function initCounters() {
+    const counters = document.querySelectorAll("[data-count]");
+    if (prefersReducedMotion || !counters.length) return;
+
+    const render = (el, n) => {
+      el.textContent = (el.dataset.prefix || "") + n.toLocaleString() + (el.dataset.suffix || "");
+    };
+
+    counters.forEach((el) => render(el, 0));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          observer.unobserve(el);
+          const target = parseInt(el.dataset.count, 10);
+          const start = performance.now();
+          const duration = 1600;
+          (function tick(now) {
+            const t = Math.min((now - start) / duration, 1);
+            const eased = t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
+            render(el, Math.floor(eased * target));
+            if (t < 1) requestAnimationFrame(tick);
+            else render(el, target);
+          })(start);
+        });
+      },
+      { threshold: 0.5 }
+    );
+
+    counters.forEach((el) => observer.observe(el));
+  }
+
+  // ============================================
   // INIT ALL
   // ============================================
   document.addEventListener("DOMContentLoaded", function () {
     initScrollReveals();
+    initHeroParticles();
+    initCounters();
     initTimeline();
     initHeaderScroll();
     initSectionTransitions();
