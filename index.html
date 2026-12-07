@@ -24,14 +24,18 @@
     <meta property="og:url" content="https://kev-c.dev/">
     <meta property="og:title" content="Kevin Calescibetta | Senior Software Engineer, Payments">
     <meta property="og:description" content="I help businesses find the right way to take payments, get them up and running, and build what's missing. Senior software engineer in Scottsdale, Arizona.">
-    <meta property="og:image" content="https://kev-c.dev/assets/img/profile.jpg">
+    <meta property="og:image" content="https://kev-c.dev/assets/img/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kevin Calescibetta, Senior Software Engineer, Payments, with the Phoenix skyline behind">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://kev-c.dev/">
     <meta name="twitter:title" content="Kevin Calescibetta | Senior Software Engineer, Payments">
     <meta name="twitter:description" content="I help businesses find the right way to take payments, get them up and running, and build what's missing. Senior software engineer in Scottsdale, Arizona.">
-    <meta name="twitter:image" content="https://kev-c.dev/assets/img/profile.jpg">
+    <meta name="twitter:image" content="https://kev-c.dev/assets/img/og-card.jpg">
+    <meta name="twitter:image:alt" content="Kevin Calescibetta, Senior Software Engineer, Payments, with the Phoenix skyline behind">
 
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
@@ -40,7 +44,7 @@
           "@type": "Person",
           "name": "Kevin Calescibetta",
           "url": "https://kev-c.dev/",
-          "image": "https://kev-c.dev/assets/img/profile.jpg",
+          "image": "https://kev-c.dev/assets/img/headshot-640.jpg",
           "sameAs": [
             "https://www.linkedin.com/in/kevc-dev/",
             "https://github.com/kevc-dev"
@@ -78,9 +82,8 @@
     <meta name="geo.placename" content="Scottsdale, Arizona">
 
     <!-- Safari / PWA theming -->
-    <meta name="theme-color" content="#000000">
-    <meta name="color-scheme" content="dark light">
-    <meta name="supported-color-schemes" content="dark light">
+    <meta name="theme-color" content="#14171c">
+    <meta name="color-scheme" content="dark">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -88,19 +91,19 @@
 
     <style>
         /* Critical CSS for above-the-fold content */
-        :root{--primary:#ffb800;--black:#000000;--white:#ffffff;--gray:#f0f0f0}
+        :root{--bg:#14171c;--text:#eef0f2}
         *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
-        body{background-color:var(--black);color:var(--white);line-height:1.6}
-        .container{max-width:1200px;margin:0 auto;padding:0 20px}
-        header{background-color:var(--black);padding:20px 0;position:fixed;width:100%;top:0;z-index:1000}
+        html,body{background-color:var(--bg);color:var(--text);line-height:1.6}
+        .container{max-width:1120px;margin:0 auto;padding:0 24px}
+        header{padding:18px 0;position:fixed;width:100%;top:0;z-index:1000}
     </style>
     <!-- Link to external CSS file -->
+    <link rel="preload" as="image" href="assets/img/skyline-1400.jpg" imagesrcset="assets/img/skyline-1400.jpg 1400w, assets/img/skyline-2400.jpg 2400w" imagesizes="100vw">
     <link rel="stylesheet" href="assets/css/style.css">
     <!-- Fallback: keep content visible when JS is disabled -->
     <noscript>
         <style>
-            .reveal, .reveal-left, .reveal-right, .reveal-scale,
-            .timeline-item, .skill-tag, .reveal-word {
+            .reveal, .timeline-item, .skill-tag {
                 opacity: 1 !important;
                 transform: none !important;
                 filter: none !important;
@@ -135,19 +138,20 @@
     </header>
 
     <section class="hero">
+        <img class="hero-bg" src="assets/img/skyline-1400.jpg" srcset="assets/img/skyline-1400.jpg 1400w, assets/img/skyline-2400.jpg 2400w" sizes="100vw" width="2400" height="919" alt="" fetchpriority="high">
         <div class="container">
             <div class="hero-content">
                 <h1>Kevin Calescibetta</h1>
                 <p style="margin-bottom: 16px;">I help businesses find the right way to take payments, get them up and running, and build what's missing.</p>
                 <p>I'm a senior software engineer in Scottsdale, Arizona, with 7+ years in financial software. These days I build with a team of AI agents.</p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn"><span style="position:relative;z-index:1">View My Work</span></a>
-                    <a href="#connect" class="btn btn-outline"><span style="position:relative;z-index:1">Let's Connect</span></a>
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#connect" class="btn btn-outline">Let's Connect</a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="profile-photo">
-                    <img src="assets/img/profile.jpg" alt="Kevin Calescibetta, payments engineer based in Scottsdale, Arizona" width="320" height="320" style="border-radius: 50%; border: 5px solid #000000; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); max-width: 320px; width: 100%;">
+                    <img src="assets/img/headshot-320.jpg" srcset="assets/img/headshot-320.jpg 320w, assets/img/headshot-640.jpg 640w" sizes="(max-width: 768px) 168px, 300px" alt="Kevin Calescibetta, payments engineer based in Scottsdale, Arizona" width="640" height="640">
                 </div>
             </div>
         </div>
@@ -263,9 +267,7 @@
         </div>
     </section>
 
-    <div class="section-gradient gradient-black-to-white"></div>
-
-    <!-- ===== LIGHT BLOCK: "The Substance" ===== -->
+        <!-- ===== LIGHT BLOCK: "The Substance" ===== -->
 
     <section id="what-i-do" class="section section-light">
         <div class="container">
@@ -289,9 +291,7 @@
         </div>
     </section>
 
-    <div class="section-gradient gradient-white-to-black"></div>
-
-    <!-- ===== DARK BLOCK: "The Story" ===== -->
+        <!-- ===== DARK BLOCK: "The Story" ===== -->
 
     <section id="journey" class="section">
         <div class="container">
@@ -305,7 +305,7 @@
                     <div class="timeline-content timeline-expandable expanded">
                         <div class="timeline-header">
                             <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
+                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img" loading="lazy" width="44" height="44"></div>
                                 <div>
                                     <h3>MiCamp Solutions</h3>
                                     <p class="timeline-role">Senior Software Engineer</p>
@@ -364,7 +364,7 @@
                     <div class="timeline-content timeline-expandable expanded">
                         <div class="timeline-header">
                             <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img"></div>
+                                <div class="company-logo"><img src="assets/img/MiCamp.jpeg" alt="MiCamp Solutions" class="company-logo-img" loading="lazy" width="44" height="44"></div>
                                 <div>
                                     <h3>MiCamp Solutions</h3>
                                     <p class="timeline-role">Software Engineer</p>
@@ -406,7 +406,7 @@
                     <div class="timeline-content timeline-expandable expanded">
                         <div class="timeline-header">
                             <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/TCS.png" alt="Tata Consultancy Services" class="company-logo-img"></div>
+                                <div class="company-logo"><img src="assets/img/TCS.png" alt="Tata Consultancy Services" class="company-logo-img" loading="lazy" width="44" height="44"></div>
                                 <div>
                                     <h3>Tata Consultancy Services</h3>
                                     <p class="timeline-role">Intermediate Developer</p>
@@ -417,7 +417,7 @@
                             <p class="timeline-location">Remote</p>
                             <p class="year">Oct 2021 – Jan 2023</p>
                             <div class="timeline-client">
-                                <img src="assets/img/scotiabank.png" alt="Scotiabank" class="client-logo-img">
+                                <img src="assets/img/scotiabank.png" alt="Scotiabank" class="client-logo-img" loading="lazy" width="20" height="20">
                                 <span class="client-label">Client: Scotiabank (Toronto, Canada)</span>
                             </div>
                             <div class="timeline-card-flipper">
@@ -452,7 +452,7 @@
                     <div class="timeline-content timeline-expandable expanded">
                         <div class="timeline-header">
                             <div class="timeline-company-info">
-                                <div class="company-logo"><img src="assets/img/Teleperformance.jpeg" alt="Teleperformance" class="company-logo-img"></div>
+                                <div class="company-logo"><img src="assets/img/Teleperformance.jpeg" alt="Teleperformance" class="company-logo-img" loading="lazy" width="44" height="44"></div>
                                 <div>
                                     <h3>Teleperformance</h3>
                                     <p class="timeline-role">Developer I</p>
@@ -595,7 +595,7 @@
         <div class="container">
             <h2 class="section-title reveal">Education</h2>
             <div class="education-grid reveal-stagger">
-                <div class="education-item" style="--reveal-index: 0">
+                <div class="education-item reveal" style="--reveal-index: 0">
                     <h3>Master of Computer Science</h3>
                     <p>Arizona State University <span role="img" aria-label="ASU pitchfork">&#128305;</span></p>
                     <p class="edu-year">December 2026</p>
@@ -604,7 +604,7 @@
                     <h3>Professional Certifications</h3>
                     <p>Software Engineering, Big Data, AI and Machine Learning</p>
                     <p>Arizona State University</p>
-                    <p class="edu-year"><a href="https://www.linkedin.com/in/kevc-dev/details/certifications/" target="_blank" rel="noopener noreferrer" style="color: inherit;">View on LinkedIn &#8599;</a></p>
+                    <p class="edu-year"><a href="https://www.linkedin.com/in/kevc-dev/details/certifications/" target="_blank" rel="noopener noreferrer">View on LinkedIn &#8599;</a></p>
                 </div>
                 <div class="education-item reveal" style="--reveal-index: 2">
                     <h3>Bachelor's Degree</h3>
@@ -620,16 +620,14 @@
         <div class="container">
             <h2 class="section-title reveal">Beyond the Code</h2>
             <div class="about-content reveal" style="--reveal-index: 1">
-                <p class="about-text">I've spent my career on software that moves money: payroll systems, a bank's web platform, and now payment processing. The part I enjoy most is when a client explains a problem and I get to design the answer and then build it.
-Since 2026, most of my code has been written together with Claude. That changed how I see the job. Writing code matters less than it used to, and architecture, review and judgment matter more. That is the kind of engineer I want to be: strong on fundamentals, comfortable with AI, and close to the client.
-My Master of Computer Science is from Arizona State University (December 2026). I'm a U.S. Permanent Resident and require no sponsorship.</p>
+                <p class="about-text">I've spent my career on software that moves money: payroll systems, a bank's web platform, and now payment processing. The part I enjoy most is when a client explains a problem and I get to design the answer and then build it.</p>
+                <p class="about-text">Since 2026, most of my code has been written together with Claude. That changed how I see the job. Writing code matters less than it used to, and architecture, review and judgment matter more. That is the kind of engineer I want to be: strong on fundamentals, comfortable with AI, and close to the client.</p>
+                <p class="about-text">My Master of Computer Science is from Arizona State University (December 2026). I'm a U.S. Permanent Resident and require no sponsorship.</p>
             </div>
         </div>
     </section>
 
-    <div class="section-gradient gradient-black-to-gold"></div>
-
-    <!-- ===== GOLD BLOCK: "The CTA" ===== -->
+        <!-- ===== SANDSTONE BLOCK: "The CTA" ===== -->
 
     <section id="connect" class="section connect-section">
         <div class="container">
@@ -668,11 +666,9 @@ My Master of Computer Science is from Arizona State University (December 2026). 
         </div>
     </section>
 
-    <div class="section-gradient gradient-gold-to-black"></div>
-
-    <footer>
+        <footer>
         <div class="container footer-content">
-            <p>When I'm not coding, you can find me exploring the <a href="assets/ee/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffaa33;"><b>Arizona desert</b> 🌵</a></p>
+            <p>When I'm not coding, you can find me exploring the <a href="assets/ee/index.html" target="_blank" rel="noopener noreferrer"><b>Arizona desert</b> 🌵</a></p>
             <p style="margin-top: 20px; font-size: 14px;">&copy; <span id="footer-year">2027</span> Kevin Calescibetta. All rights reserved.</p>
         </div>
     </footer>

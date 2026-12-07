@@ -39,20 +39,20 @@
   // 1. SCROLL-TRIGGERED SECTION REVEALS
   // ============================================
   function initScrollReveals() {
-    const revealElements = document.querySelectorAll(".reveal, .reveal-left, .reveal-right, .reveal-scale");
+    const revealElements = document.querySelectorAll(".reveal");
 
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("revealed");
-            // Don't unobserve — allows re-triggering if needed
+            // Stays observed so it can re-trigger if needed
           }
         });
       },
       {
-        threshold: 0.15,
-        rootMargin: "0px 0px -60px 0px",
+        threshold: 0.1,
+        rootMargin: "0px 0px -40px 0px",
       }
     );
 
@@ -111,7 +111,7 @@
         // Activate dots and items based on their position
         dots.forEach((dot, i) => {
           const dotRect = dot.getBoundingClientRect();
-          if (dotRect.top < windowHeight * 0.7) {
+          if (dotRect.top < windowHeight * 0.85) {
             dot.classList.add("active");
             if (items[i]) items[i].classList.add("revealed");
           }
@@ -126,16 +126,12 @@
   // ============================================
   function initHeaderScroll() {
     const connectSection = document.querySelector(".connect-section");
-    const lightSections = document.querySelectorAll(".section-light, .gradient-black-to-white, .gradient-white-to-black");
+    const lightSections = document.querySelectorAll(".section-light");
 
     window.addEventListener(
       "scroll",
       () => {
-        const heroSection = document.querySelector(".hero");
-        if (!heroSection) return;
-        const heroHeight = heroSection.offsetHeight;
-
-        if (window.scrollY > heroHeight * 0.9) {
+        if (window.scrollY > 24) {
           header.classList.add("scrolled");
         } else {
           header.classList.remove("scrolled");
@@ -170,26 +166,6 @@
   }
 
   // ============================================
-  // 9. SMOOTH SECTION TRANSITIONS (gradient blends)
-  // ============================================
-  function initSectionTransitions() {
-    const sections = document.querySelectorAll(".section, .focus-section");
-
-    sections.forEach((section) => {
-      const next = section.nextElementSibling;
-      if (!next) return;
-
-      const sectionBg = getComputedStyle(section).backgroundColor;
-      const nextBg = getComputedStyle(next).backgroundColor;
-
-      // Only add transition if colors differ
-      if (sectionBg !== nextBg) {
-        section.classList.add("has-transition");
-      }
-    });
-  }
-
-  // ============================================
   // 10. SKILL TAGS STAGGER ANIMATION
   // ============================================
   function initSkillTags() {
@@ -214,7 +190,7 @@
   }
 
   // ============================================
-  // HERO PARTICLES (quiet gold dots behind the hero)
+  // HERO PARTICLES (faint sandstone dots drifting over the skyline)
   // ============================================
   function initHeroParticles() {
     const hero = document.querySelector(".hero");
@@ -222,7 +198,7 @@
 
     const canvas = document.createElement("canvas");
     canvas.classList.add("hero-particles");
-    hero.insertBefore(canvas, hero.firstChild);
+    hero.insertBefore(canvas, hero.querySelector(".container"));
     const ctx = canvas.getContext("2d");
     let particles = [];
     let running = true;
@@ -230,7 +206,7 @@
     function setup() {
       canvas.width = hero.offsetWidth;
       canvas.height = hero.offsetHeight;
-      const count = Math.floor((canvas.width * canvas.height) / 18000);
+      const count = Math.floor((canvas.width * canvas.height) / 24000);
       particles = Array.from({ length: count }, () => ({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
@@ -247,7 +223,7 @@
       particles.forEach((p) => {
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 184, 0, ${p.alpha})`;
+        ctx.fillStyle = `rgba(232, 218, 196, ${p.alpha})`;
         ctx.fill();
         p.x = (p.x + p.vx + canvas.width) % canvas.width;
         p.y = (p.y + p.vy + canvas.height) % canvas.height;
@@ -261,7 +237,7 @@
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[k].x, particles[k].y);
-            ctx.strokeStyle = `rgba(255, 184, 0, ${0.05 * (1 - dist / 100)})`;
+            ctx.strokeStyle = `rgba(232, 218, 196, ${0.07 * (1 - dist / 100)})`;
             ctx.lineWidth = 0.5;
             ctx.stroke();
           }
@@ -333,7 +309,6 @@
     initCounters();
     initTimeline();
     initHeaderScroll();
-    initSectionTransitions();
     initSkillTags();
   });
 })();
