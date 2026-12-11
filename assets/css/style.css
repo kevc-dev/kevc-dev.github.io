@@ -1,7 +1,6 @@
 /* ============================================
    kev-c.dev
-   Palette taken from the Phoenix skyline photo:
-   slate sky, sandstone buildings, warm sand.
+   Slate, sandstone and warm sand, over a Sonoran desert photo.
    ============================================ */
 :root {
     /* Dark surfaces */
@@ -231,20 +230,21 @@ header.header-gold .hamburger div {
     padding: 150px 0 120px;
 }
 
-/* Skyline photo */
+/* Desert photo */
 .hero-bg {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 22% 100%;
+    object-position: 100% 100%;
+    filter: saturate(0.8) brightness(0.7);
     z-index: 0;
     animation: skyline-drift 50s ease-in-out infinite alternate;
-    transform-origin: 30% 80%;
+    transform-origin: 60% 70%;
 }
 
-/* Darkens the sky for the text and fades the city into the page */
+/* Darkens the sky for the text and fades the desert floor into the page */
 .hero::after {
     content: '';
     position: absolute;
@@ -317,7 +317,7 @@ h1 {
 }
 
 .hero p + p {
-    color: rgba(238, 240, 242, 0.86);
+    color: rgba(238, 240, 242, 0.94);
     margin-bottom: 36px;
 }
 
@@ -1351,7 +1351,7 @@ footer a:hover {
     }
 
     .hero-bg {
-        object-position: 12% 100%;
+        object-position: 58% 100%;
     }
 
     /* Text is centred on phones, so the darkening is even across the width */
