@@ -1315,9 +1315,10 @@ footer a:hover {
         background-color: var(--accent);
     }
 
+    /* Extra room under the buttons so the desert shows on phones */
     .hero {
         min-height: 0;
-        padding: 120px 0 88px;
+        padding: 120px 0 clamp(220px, 34vh, 300px);
     }
 
     .hero .container {
@@ -1350,16 +1351,24 @@ footer a:hover {
         justify-content: center;
     }
 
-    .hero-bg {
-        object-position: 58% 100%;
+    /* The second button sits over the bright desert floor on phones */
+    .btn-outline {
+        background-color: rgba(20, 23, 28, 0.64);
     }
 
-    /* Text is centred on phones, so the darkening is even across the width */
+    .hero-bg {
+        object-position: 54% 100%;
+        filter: saturate(0.85) brightness(0.78);
+    }
+
+    /* Text is centred on phones, so the darkening is even across the width.
+       It is strong behind the text and light over the desert below it. */
     .hero::after {
         background: linear-gradient(to bottom,
-            rgba(20, 23, 28, 0.55) 0%,
-            rgba(20, 23, 28, 0.5) 60%,
-            rgba(20, 23, 28, 0.7) 88%,
+            rgba(20, 23, 28, 0.58) 0%,
+            rgba(20, 23, 28, 0.58) 58%,
+            rgba(20, 23, 28, 0.12) 74%,
+            rgba(20, 23, 28, 0.2) 90%,
             var(--bg) 100%);
     }
 
