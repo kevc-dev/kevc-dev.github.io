@@ -98,7 +98,7 @@
         header{padding:18px 0;position:fixed;width:100%;top:0;z-index:1000}
     </style>
     <!-- Link to external CSS file -->
-    <link rel="preload" as="image" href="assets/img/desert-1400.jpg" imagesrcset="assets/img/desert-1400.jpg 1400w, assets/img/desert-2400.jpg 2400w" imagesizes="100vw">
+    <link rel="preload" as="image" type="image/avif" href="assets/img/desert-2400.avif" imagesrcset="assets/img/desert-1400.avif 1400w, assets/img/desert-2400.avif 2400w, assets/img/desert-3600.avif 3600w" imagesizes="100vw">
     <link rel="stylesheet" href="assets/css/style.css">
     <!-- Fallback: keep content visible when JS is disabled -->
     <noscript>
@@ -138,7 +138,10 @@
     </header>
 
     <section class="hero">
-        <img class="hero-bg" src="assets/img/desert-1400.jpg" srcset="assets/img/desert-1400.jpg 1400w, assets/img/desert-2400.jpg 2400w" sizes="100vw" width="2400" height="1500" alt="" fetchpriority="high">
+        <picture>
+            <source type="image/avif" srcset="assets/img/desert-1400.avif 1400w, assets/img/desert-2400.avif 2400w, assets/img/desert-3600.avif 3600w" sizes="100vw">
+            <img class="hero-bg" src="assets/img/desert-2400.jpg" srcset="assets/img/desert-1400.jpg 1400w, assets/img/desert-2400.jpg 2400w" sizes="100vw" width="2400" height="1500" alt="" fetchpriority="high">
+        </picture>
         <div class="container">
             <div class="hero-content">
                 <h1>Kevin Calescibetta</h1>
@@ -151,7 +154,7 @@
             </div>
             <div class="hero-image">
                 <div class="profile-photo">
-                    <img src="assets/img/profile3.jpeg" srcset="assets/img/profile3.jpeg 320w, assets/img/profile3.jpeg 640w" sizes="(max-width: 768px) 168px, 300px" alt="Kevin Calescibetta, payments engineer based in Scottsdale, Arizona" width="640" height="640">
+                    <img src="assets/img/headshot-320.jpg" srcset="assets/img/headshot-320.jpg 320w, assets/img/headshot-640.jpg 640w" sizes="(max-width: 768px) 168px, 300px" alt="Kevin Calescibetta, payments engineer based in Scottsdale, Arizona" width="640" height="640">
                 </div>
             </div>
         </div>

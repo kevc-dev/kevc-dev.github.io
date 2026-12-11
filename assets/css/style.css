@@ -1228,8 +1228,8 @@ footer a:hover {
 }
 
 @keyframes skyline-drift {
-    from { transform: scale(1.02); }
-    to { transform: scale(1.1); }
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
 }
 
 .hero h1 {
